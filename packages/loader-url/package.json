@@ -19,7 +19,7 @@
   "homepage": "https://github.com/steelbrain/pundle#readme",
   "dependencies": {
     "pundle-api": "2.0.0-beta26",
-    "sb-fs": "^2.0.0"
+    "sb-fs": "^4.0.0"
   },
   "devDependencies": {}
 }
