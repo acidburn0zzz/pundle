@@ -19,15 +19,15 @@
   "homepage": "https://github.com/steelbrain/pundle#readme",
   "dependencies": {
     "debug": "^2.4.4",
-    "express": "^4.14.0",
+    "express": "^5.2.1",
     "lodash.uniq": "^4.5.0",
     "promise.defer": "^1.0.0",
     "pundle": "2.0.0-beta26",
     "pundle-api": "2.0.0-beta26",
     "pundle-reporter-default": "2.0.0-beta26",
     "sb-event-kit": "^3.0.0",
-    "sb-fs": "^2.0.0",
-    "ws": "^1.1.1"
+    "sb-fs": "^4.0.0",
+    "ws": "^5.2.5"
   },
   "optionalDependencies": {
     "uws": "^0.14.5"
